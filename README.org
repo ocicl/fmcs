@@ -4,7 +4,7 @@ FMCS: the Flavors Meta-Class System for Common Lisp and alternative to CLOS+MOP,
 
 |---------+--------------------------------------------|
 | source  | git:https://github.com/thephoeron/fmcs.git |
-| commit  | 6109fb3                                    |
+| commit  | 75540f2                                    |
 | systems | fmcs                                       |
 |---------+--------------------------------------------|
   
